@@ -8,7 +8,7 @@ There are tutorials already available for installing TORCS. Check [TORCS homepag
 
 
 ## Building TORCS from Source
-If you are building **torcs-1.3.7** from source, you may end up with some common errors while running **configure** or **make**. Look at the following sections for such errors and their solution to fix them.
+If you are building **torcs-1.3.7** from source, you may end up with some common errors while running **configure** or **make**. Look at the following sections for such errors and their solution to fix them. Also, look at [gcc notes](gcc-notes) for additional gcc version specific compilation.
 
 
 
@@ -103,5 +103,7 @@ If you get above **isnan** error in **src/drivers/olethros/geometry.cpp** while 
 
 
 
-[Wiki Home](Home)
+## Links
+- [GCC Notes](gcc-notes)
+- [Wiki Home](Home)
 
